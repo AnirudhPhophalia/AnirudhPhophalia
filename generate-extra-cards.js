@@ -157,15 +157,17 @@ function createSVG(visitorCount) {
 
       <!-- Project 3 -->
       <rect class="box" x="0" y="115" width="${(width-2*padding)/2 - 10}" height="100" />
-      <text class="title" x="15" y="140">🧠 MAD1 Quiz Master</text>
-      <text class="body" x="15" y="160">Interactive quiz platform with time-bound</text>
-      <text class="body" x="15" y="175">rounds, scoring, and an interactive UI.</text>
+      <text class="title" x="15" y="140"> InvestCircle</text>
+      <text class="body" x="15" y="160">Peer-to-peer stock research and community platform featuring threaded stock discussions,</text>
+      <text class="body" x="15" y="180"> a swipeable market news reel with video/voice, </text>
+      <text class="body" x="15" y="200"> personal portfolio & P&L tracking, and live company fundamentals.</text>
 
       <!-- Project 4 -->
       <rect class="box" x="${(width-2*padding)/2 + 10}" y="115" width="${(width-2*padding)/2 - 10}" height="100" />
-      <text class="title" x="${(width-2*padding)/2 + 25}" y="140">📷 QR Code Generator</text>
-      <text class="body" x="${(width-2*padding)/2 + 25}" y="160">Real-time QR code generator supporting</text>
-      <text class="body" x="${(width-2*padding)/2 + 25}" y="175">logos and camera input.</text>
+      <text class="title" x="${(width-2*padding)/2 + 25}" y="140">SurfaceGuardAI </text>
+      <text class="body" x="${(width-2*padding)/2 + 25}" y="160">Segments four steel defect classes with per-image normalization, A 4-model CNN ensemble with tuned thresholds and TTA achieved 0.67637 on Kaggle.</text>
+      <text class="body" x="${(width-2*padding)/2 + 25}" y="175">centered crops, and synthetic augmentation.</text>
+      <text class="body" x="${(width-2*padding)/2 + 25}" y="195">A 4-model CNN ensemble with tuned thresholds and TTA achieved 0.87637 on Kaggle.</text>
     </g>
   </g>
 
