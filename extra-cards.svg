@@ -1,136 +1,396 @@
-
-<svg xmlns="http://www.w3.org/2000/svg" width="850" height="810" viewBox="0 0 850 810">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="796" viewBox="0 0 920 796" role="img" aria-labelledby="title description">
+  <title id="title">Technology stack</title>
+  <desc id="description">Languages, web development, data science, machine learning, AI, NLP, transformers, MLOps, developer tools, and databases.</desc>
   <defs>
-    <style type="text/css">
-      <![CDATA[
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
-        
-        .text { font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif; }
-        .header { font-size: 20px; font-weight: 600; fill: #0550ae; font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif; letter-spacing: 0.5px; }
-        .subheader { font-size: 16px; font-weight: 600; fill: #24292f; font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif; letter-spacing: 0.3px; }
-        .body { font-size: 13px; fill: #57606a; font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif; }
-        .title { font-size: 14px; font-weight: 600; fill: #0550ae; font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif; }
-        .box { fill: #ffffff; stroke: #e4e2e2; stroke-width: 1px; rx: 6px; ry: 6px; }
-      ]]>
-    </style>
-    <linearGradient id="borderGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0550ae" />
-      <stop offset="50%" style="stop-color:#1a7f37" />
-      <stop offset="100%" style="stop-color:#0550ae" />
+    <linearGradient id="stackFrameGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0550ae" />
+      <stop offset="100%" stop-color="#1a7f37" />
     </linearGradient>
+    <style>
+      .title { font: 700 21px 'Segoe UI', Arial, sans-serif; fill: #0550ae; letter-spacing: .3px; }
+      .subtitle { font: 13px 'Segoe UI', Arial, sans-serif; fill: #57606a; }
+      .category { font: 600 14px 'Segoe UI', Arial, sans-serif; fill: #24292f; }
+      .skill { font: 12px 'Segoe UI', Arial, sans-serif; fill: #24292f; }
+      .categoryCard { fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1; }
+      .pill { fill: #ffffff; stroke: #d0d7de; stroke-width: 1; }
+    </style>
   </defs>
+  <rect x="1" y="1" width="918" height="794" rx="18" fill="#ffffff" stroke="url(#stackFrameGradient)" stroke-width="2" />
+  <text x="46" y="42" class="title">Technology Stack</text>
+  <text x="46" y="67" class="subtitle">A categorized overview of the tools and technologies in my toolkit</text>
+  <line x1="46" y1="84" x2="874" y2="84" stroke="#d0d7de" />
 
-  <!-- BACKGROUND RECTANGLE -->
-  <rect x="0" y="0" width="850" height="810" rx="16" fill="#f6f8fa" />
-  <rect x="1" y="1" width="848" height="808" rx="15" fill="none" stroke="url(#borderGradient)" stroke-width="2" />
+    <rect x="28" y="112" width="420" height="104" rx="12" class="categoryCard" />
+    <text x="46" y="132" class="category">Languages</text>
+    <rect x="46" y="141" width="384" height="1" fill="#d0d7de" />
 
-  <!-- TECH STACK -->
-  <g transform="translate(30, 30)">
-    <text class="header" x="0" y="20">Tech Stack</text>
-    <g transform="translate(0, 60)">
-      <circle cx="10" cy="-4" r="5" fill="#3776AB" /><text class="body" x="22" y="0">Python</text>
-<circle cx="168" cy="-4" r="5" fill="#00599C" /><text class="body" x="180" y="0">C</text>
-<circle cx="326" cy="-4" r="5" fill="#00599C" /><text class="body" x="338" y="0">C++</text>
-<circle cx="484" cy="-4" r="5" fill="#ED8B00" /><text class="body" x="496" y="0">Java</text>
-<circle cx="642" cy="-4" r="5" fill="#F7DF1E" /><text class="body" x="654" y="0">JavaScript</text>
-<circle cx="10" cy="21" r="5" fill="#3178C6" /><text class="body" x="22" y="25">TypeScript</text>
-<circle cx="168" cy="21" r="5" fill="#276DC3" /><text class="body" x="180" y="25">R</text>
-<circle cx="326" cy="21" r="5" fill="#FF6F00" /><text class="body" x="338" y="25">MATLAB</text>
-<circle cx="484" cy="21" r="5" fill="#339933" /><text class="body" x="496" y="25">Node.js</text>
-<circle cx="642" cy="21" r="5" fill="#000000" /><text class="body" x="654" y="25">Express.js</text>
-<circle cx="10" cy="46" r="5" fill="#E0234E" /><text class="body" x="22" y="50">NestJS</text>
-<circle cx="168" cy="46" r="5" fill="#000000" /><text class="body" x="180" y="50">Flask</text>
-<circle cx="326" cy="46" r="5" fill="#37814A" /><text class="body" x="338" y="50">Celery</text>
-<circle cx="484" cy="46" r="5" fill="#DD0031" /><text class="body" x="496" y="50">Angular</text>
-<circle cx="642" cy="46" r="5" fill="#20232a" /><text class="body" x="654" y="50">React</text>
-<circle cx="10" cy="71" r="5" fill="#4FC08D" /><text class="body" x="22" y="75">Vue.js</text>
-<circle cx="168" cy="71" r="5" fill="#E34F26" /><text class="body" x="180" y="75">HTML5</text>
-<circle cx="326" cy="71" r="5" fill="#1572B6" /><text class="body" x="338" y="75">CSS3</text>
-<circle cx="484" cy="71" r="5" fill="#7952B3" /><text class="body" x="496" y="75">Bootstrap</text>
-<circle cx="642" cy="71" r="5" fill="#38B2AC" /><text class="body" x="654" y="75">TailwindCSS</text>
-<circle cx="10" cy="96" r="5" fill="#85EA2D" /><text class="body" x="22" y="100">Swagger</text>
-<circle cx="168" cy="96" r="5" fill="#150458" /><text class="body" x="180" y="100">Pandas</text>
-<circle cx="326" cy="96" r="5" fill="#013243" /><text class="body" x="338" y="100">NumPy</text>
-<circle cx="484" cy="96" r="5" fill="#11557C" /><text class="body" x="496" y="100">Matplotlib</text>
-<circle cx="642" cy="96" r="5" fill="#4B8BBE" /><text class="body" x="654" y="100">Seaborn</text>
-<circle cx="10" cy="121" r="5" fill="#F7931E" /><text class="body" x="22" y="125">Scikit-Learn</text>
-<circle cx="168" cy="121" r="5" fill="#FF6F00" /><text class="body" x="180" y="125">TensorFlow</text>
-<circle cx="326" cy="121" r="5" fill="#EE4C2C" /><text class="body" x="338" y="125">PyTorch</text>
-<circle cx="484" cy="121" r="5" fill="#5C3EE8" /><text class="body" x="496" y="125">OpenCV</text>
-<circle cx="642" cy="121" r="5" fill="#FFD21E" /><text class="body" x="654" y="125">Hugging Face</text>
-<circle cx="10" cy="146" r="5" fill="#44A833" /><text class="body" x="22" y="150">Anaconda</text>
-<circle cx="168" cy="146" r="5" fill="#4169E1" /><text class="body" x="180" y="150">PostgreSQL</text>
-<circle cx="326" cy="146" r="5" fill="#47A248" /><text class="body" x="338" y="150">MongoDB</text>
-<circle cx="484" cy="146" r="5" fill="#4479A1" /><text class="body" x="496" y="150">MySQL</text>
-<circle cx="642" cy="146" r="5" fill="#003B57" /><text class="body" x="654" y="150">SQLite</text>
-<circle cx="10" cy="171" r="5" fill="#DC382D" /><text class="body" x="22" y="175">Redis</text>
-<circle cx="168" cy="171" r="5" fill="#232F3E" /><text class="body" x="180" y="175">AWS</text>
-<circle cx="326" cy="171" r="5" fill="#0db7ed" /><text class="body" x="338" y="175">Docker</text>
-<circle cx="484" cy="171" r="5" fill="#000000" /><text class="body" x="496" y="175">Vercel</text>
-<circle cx="642" cy="171" r="5" fill="#3448C5" /><text class="body" x="654" y="175">Cloudinary</text>
-<circle cx="10" cy="196" r="5" fill="#FCC624" /><text class="body" x="22" y="200">Linux</text>
-<circle cx="168" cy="196" r="5" fill="#557C94" /><text class="body" x="180" y="200">Kali Linux</text>
-<circle cx="326" cy="196" r="5" fill="#FF6C37" /><text class="body" x="338" y="200">Postman</text>
-<circle cx="484" cy="196" r="5" fill="#F05032" /><text class="body" x="496" y="200">Git</text>
-<circle cx="642" cy="196" r="5" fill="#181717" /><text class="body" x="654" y="200">GitHub</text>
-<circle cx="10" cy="221" r="5" fill="#0052CC" /><text class="body" x="22" y="225">Bitbucket</text>
-<circle cx="168" cy="221" r="5" fill="#0052CC" /><text class="body" x="180" y="225">Jira</text>
+        <rect x="46" y="152" width="77" height="25" rx="12.5" class="pill" />
+        <circle cx="58" cy="164.5" r="3.5" fill="#3776AB" />
+        <text x="67" y="169" class="skill">Python</text>
 
-    </g>
-  </g>
+        <rect x="131" y="152" width="42" height="25" rx="12.5" class="pill" />
+        <circle cx="143" cy="164.5" r="3.5" fill="#00599C" />
+        <text x="152" y="169" class="skill">C</text>
 
-  <!-- FEATURED PROJECTS -->
-  <g transform="translate(30, 380)">
-    <text class="header" x="0" y="20">Featured Projects</text>
-    
-    <g transform="translate(0, 40)">
-      <!-- Project 1 -->
-      <rect class="box" x="0" y="0" width="385" height="100" />
-      <text class="title" x="15" y="25">⛵ USV-Segmentation</text>
-      <text class="body" x="15" y="45">Semantic segmentation framework built</text>
-      <text class="body" x="15" y="60">on MMSegmentation for Unmanned Surface</text>
-      <text class="body" x="15" y="75">Vehicle perception.</text>
+        <rect x="181" y="152" width="56" height="25" rx="12.5" class="pill" />
+        <circle cx="193" cy="164.5" r="3.5" fill="#00599C" />
+        <text x="202" y="169" class="skill">C++</text>
 
-      <!-- Project 2 -->
-      <rect class="box" x="405" y="0" width="385" height="100" />
-      <text class="title" x="420" y="25">🧾 InvoiceSnap</text>
-      <text class="body" x="420" y="45">AI-powered invoice processing and</text>
-      <text class="body" x="420" y="60">management platform for automation and</text>
-      <text class="body" x="420" y="75">analytics.</text>
+        <rect x="245" y="152" width="63" height="25" rx="12.5" class="pill" />
+        <circle cx="257" cy="164.5" r="3.5" fill="#ED8B00" />
+        <text x="266" y="169" class="skill">Java</text>
 
-      <!-- Project 3 -->
-      <rect class="box" x="0" y="115" width="385" height="100" />
-      <text class="title" x="15" y="140">🧠 MAD1 Quiz Master</text>
-      <text class="body" x="15" y="160">Interactive quiz platform with time-bound</text>
-      <text class="body" x="15" y="175">rounds, scoring, and an interactive UI.</text>
+        <rect x="316" y="152" width="105" height="25" rx="12.5" class="pill" />
+        <circle cx="328" cy="164.5" r="3.5" fill="#F7DF1E" />
+        <text x="337" y="169" class="skill">JavaScript</text>
 
-      <!-- Project 4 -->
-      <rect class="box" x="405" y="115" width="385" height="100" />
-      <text class="title" x="420" y="140">📷 QR Code Generator</text>
-      <text class="body" x="420" y="160">Real-time QR code generator supporting</text>
-      <text class="body" x="420" y="175">logos and camera input.</text>
-    </g>
-  </g>
+        <rect x="46" y="184" width="105" height="25" rx="12.5" class="pill" />
+        <circle cx="58" cy="196.5" r="3.5" fill="#3178C6" />
+        <text x="67" y="201" class="skill">TypeScript</text>
 
-  <!-- CONTACT & VISITOR COUNT -->
-  <g transform="translate(30, 680)">
-    <text class="header" x="0" y="20">Contact Me</text>
-    
-    <g transform="translate(0, 50)">
-      <text class="subheader" x="0" y="10">📧 anirudhphophalia@gmail.com</text>
-      <text class="subheader" x="0" y="35">💼 linkedin.com/in/anirudh-phophalia</text>
-      <text class="subheader" x="0" y="60">💬 Discord: anirudhphophalia</text>
-    </g>
-  </g>
+        <rect x="159" y="184" width="42" height="25" rx="12.5" class="pill" />
+        <circle cx="171" cy="196.5" r="3.5" fill="#276DC3" />
+        <text x="180" y="201" class="skill">R</text>
 
-  <g transform="translate(455, 680)">
-    <text class="header" x="0" y="20">Visitor Count</text>
-    <g transform="translate(0, 50)">
-      <rect rx="6" ry="6" x="0" y="-12" width="100" height="28" fill="#0969da" />
-      <text class="subheader" x="10" y="7" fill="#ffffff" font-size="13px">Profile Views</text>
-      <rect rx="6" ry="6" x="100" y="-12" width="80" height="28" fill="#57606a" />
-      <text class="subheader" x="110" y="7" fill="#ffffff" font-size="13px">3,031</text>
-    </g>
-  </g>
-  
+        <rect x="209" y="184" width="77" height="25" rx="12.5" class="pill" />
+        <circle cx="221" cy="196.5" r="3.5" fill="#FF6F00" />
+        <text x="230" y="201" class="skill">MATLAB</text>
+
+    <rect x="472" y="112" width="420" height="136" rx="12" class="categoryCard" />
+    <text x="490" y="132" class="category">Web &amp; Application Development</text>
+    <rect x="490" y="141" width="384" height="1" fill="#d0d7de" />
+
+        <rect x="490" y="152" width="84" height="25" rx="12.5" class="pill" />
+        <circle cx="502" cy="164.5" r="3.5" fill="#339933" />
+        <text x="511" y="169" class="skill">Node.js</text>
+
+        <rect x="582" y="152" width="105" height="25" rx="12.5" class="pill" />
+        <circle cx="594" cy="164.5" r="3.5" fill="#000000" />
+        <text x="603" y="169" class="skill">Express.js</text>
+
+        <rect x="695" y="152" width="77" height="25" rx="12.5" class="pill" />
+        <circle cx="707" cy="164.5" r="3.5" fill="#E0234E" />
+        <text x="716" y="169" class="skill">NestJS</text>
+
+        <rect x="780" y="152" width="70" height="25" rx="12.5" class="pill" />
+        <circle cx="792" cy="164.5" r="3.5" fill="#000000" />
+        <text x="801" y="169" class="skill">Flask</text>
+
+        <rect x="490" y="184" width="77" height="25" rx="12.5" class="pill" />
+        <circle cx="502" cy="196.5" r="3.5" fill="#37814A" />
+        <text x="511" y="201" class="skill">Celery</text>
+
+        <rect x="575" y="184" width="84" height="25" rx="12.5" class="pill" />
+        <circle cx="587" cy="196.5" r="3.5" fill="#DD0031" />
+        <text x="596" y="201" class="skill">Angular</text>
+
+        <rect x="667" y="184" width="70" height="25" rx="12.5" class="pill" />
+        <circle cx="679" cy="196.5" r="3.5" fill="#20232a" />
+        <text x="688" y="201" class="skill">React</text>
+
+        <rect x="745" y="184" width="77" height="25" rx="12.5" class="pill" />
+        <circle cx="757" cy="196.5" r="3.5" fill="#4FC08D" />
+        <text x="766" y="201" class="skill">Vue.js</text>
+
+        <rect x="490" y="216" width="70" height="25" rx="12.5" class="pill" />
+        <circle cx="502" cy="228.5" r="3.5" fill="#E34F26" />
+        <text x="511" y="233" class="skill">HTML5</text>
+
+        <rect x="568" y="216" width="63" height="25" rx="12.5" class="pill" />
+        <circle cx="580" cy="228.5" r="3.5" fill="#1572B6" />
+        <text x="589" y="233" class="skill">CSS3</text>
+
+        <rect x="639" y="216" width="98" height="25" rx="12.5" class="pill" />
+        <circle cx="651" cy="228.5" r="3.5" fill="#7952B3" />
+        <text x="660" y="233" class="skill">Bootstrap</text>
+
+        <rect x="745" y="216" width="113" height="25" rx="12.5" class="pill" />
+        <circle cx="757" cy="228.5" r="3.5" fill="#38B2AC" />
+        <text x="766" y="233" class="skill">TailwindCSS</text>
+
+    <rect x="28" y="264" width="420" height="168" rx="12" class="categoryCard" />
+    <text x="46" y="284" class="category">Data Science &amp; Machine Learning</text>
+    <rect x="46" y="293" width="384" height="1" fill="#d0d7de" />
+
+        <rect x="46" y="304" width="77" height="25" rx="12.5" class="pill" />
+        <circle cx="58" cy="316.5" r="3.5" fill="#150458" />
+        <text x="67" y="321" class="skill">Pandas</text>
+
+        <rect x="131" y="304" width="70" height="25" rx="12.5" class="pill" />
+        <circle cx="143" cy="316.5" r="3.5" fill="#013243" />
+        <text x="152" y="321" class="skill">NumPy</text>
+
+        <rect x="209" y="304" width="105" height="25" rx="12.5" class="pill" />
+        <circle cx="221" cy="316.5" r="3.5" fill="#11557C" />
+        <text x="230" y="321" class="skill">Matplotlib</text>
+
+        <rect x="322" y="304" width="84" height="25" rx="12.5" class="pill" />
+        <circle cx="334" cy="316.5" r="3.5" fill="#4B8BBE" />
+        <text x="343" y="321" class="skill">Seaborn</text>
+
+        <rect x="46" y="336" width="120" height="25" rx="12.5" class="pill" />
+        <circle cx="58" cy="348.5" r="3.5" fill="#F7931E" />
+        <text x="67" y="353" class="skill">Scikit-Learn</text>
+
+        <rect x="174" y="336" width="105" height="25" rx="12.5" class="pill" />
+        <circle cx="186" cy="348.5" r="3.5" fill="#FF6F00" />
+        <text x="195" y="353" class="skill">TensorFlow</text>
+
+        <rect x="287" y="336" width="84" height="25" rx="12.5" class="pill" />
+        <circle cx="299" cy="348.5" r="3.5" fill="#EE4C2C" />
+        <text x="308" y="353" class="skill">PyTorch</text>
+
+        <rect x="46" y="368" width="77" height="25" rx="12.5" class="pill" />
+        <circle cx="58" cy="380.5" r="3.5" fill="#5C3EE8" />
+        <text x="67" y="385" class="skill">OpenCV</text>
+
+        <rect x="131" y="368" width="91" height="25" rx="12.5" class="pill" />
+        <circle cx="143" cy="380.5" r="3.5" fill="#44A833" />
+        <text x="152" y="385" class="skill">Anaconda</text>
+
+        <rect x="230" y="368" width="70" height="25" rx="12.5" class="pill" />
+        <circle cx="242" cy="380.5" r="3.5" fill="#D00000" />
+        <text x="251" y="385" class="skill">Keras</text>
+
+        <rect x="308" y="368" width="84" height="25" rx="12.5" class="pill" />
+        <circle cx="320" cy="380.5" r="3.5" fill="#EC6B23" />
+        <text x="329" y="385" class="skill">XGBoost</text>
+
+        <rect x="46" y="400" width="91" height="25" rx="12.5" class="pill" />
+        <circle cx="58" cy="412.5" r="3.5" fill="#2CA25F" />
+        <text x="67" y="417" class="skill">LightGBM</text>
+
+        <rect x="145" y="400" width="91" height="25" rx="12.5" class="pill" />
+        <circle cx="157" cy="412.5" r="3.5" fill="#FFCC00" />
+        <text x="166" y="417" class="skill">CatBoost</text>
+
+        <rect x="244" y="400" width="56" height="25" rx="12.5" class="pill" />
+        <circle cx="256" cy="412.5" r="3.5" fill="#5F4B8B" />
+        <text x="265" y="417" class="skill">JAX</text>
+
+        <rect x="308" y="400" width="120" height="25" rx="12.5" class="pill" />
+        <circle cx="320" cy="412.5" r="3.5" fill="#005CED" />
+        <text x="329" y="417" class="skill">ONNX Runtime</text>
+
+    <rect x="472" y="264" width="420" height="200" rx="12" class="categoryCard" />
+    <text x="490" y="284" class="category">AI, NLP &amp; Transformers</text>
+    <rect x="490" y="293" width="384" height="1" fill="#d0d7de" />
+
+        <rect x="490" y="304" width="120" height="25" rx="12.5" class="pill" />
+        <circle cx="502" cy="316.5" r="3.5" fill="#FFD21E" />
+        <text x="511" y="321" class="skill">Hugging Face</text>
+
+        <rect x="618" y="304" width="120" height="25" rx="12.5" class="pill" />
+        <circle cx="630" cy="316.5" r="3.5" fill="#FFD21E" />
+        <text x="639" y="321" class="skill">Transformers</text>
+
+        <rect x="746" y="304" width="70" height="25" rx="12.5" class="pill" />
+        <circle cx="758" cy="316.5" r="3.5" fill="#09A3D5" />
+        <text x="767" y="321" class="skill">spaCy</text>
+
+        <rect x="490" y="336" width="63" height="25" rx="12.5" class="pill" />
+        <circle cx="502" cy="348.5" r="3.5" fill="#154F3C" />
+        <text x="511" y="353" class="skill">NLTK</text>
+
+        <rect x="561" y="336" width="98" height="25" rx="12.5" class="pill" />
+        <circle cx="573" cy="348.5" r="3.5" fill="#1C3C3C" />
+        <text x="582" y="353" class="skill">LangChain</text>
+
+        <rect x="667" y="336" width="105" height="25" rx="12.5" class="pill" />
+        <circle cx="679" cy="348.5" r="3.5" fill="#6B4EFF" />
+        <text x="688" y="353" class="skill">LlamaIndex</text>
+
+        <rect x="490" y="368" width="105" height="25" rx="12.5" class="pill" />
+        <circle cx="502" cy="380.5" r="3.5" fill="#412991" />
+        <text x="511" y="385" class="skill">OpenAI API</text>
+
+        <rect x="603" y="368" width="105" height="25" rx="12.5" class="pill" />
+        <circle cx="615" cy="380.5" r="3.5" fill="#4285F4" />
+        <text x="624" y="385" class="skill">Gemini API</text>
+
+        <rect x="716" y="368" width="77" height="25" rx="12.5" class="pill" />
+        <circle cx="728" cy="380.5" r="3.5" fill="#111111" />
+        <text x="737" y="385" class="skill">Ollama</text>
+
+        <rect x="490" y="400" width="113" height="25" rx="12.5" class="pill" />
+        <circle cx="502" cy="412.5" r="3.5" fill="#6A5ACD" />
+        <text x="511" y="417" class="skill">LoRA &amp; PEFT</text>
+
+        <rect x="611" y="400" width="184" height="25" rx="12.5" class="pill" />
+        <circle cx="623" cy="412.5" r="3.5" fill="#FFD21E" />
+        <text x="632" y="417" class="skill">Hugging Face Datasets</text>
+
+        <rect x="490" y="432" width="105" height="25" rx="12.5" class="pill" />
+        <circle cx="502" cy="444.5" r="3.5" fill="#F7A501" />
+        <text x="511" y="449" class="skill">Accelerate</text>
+
+        <rect x="603" y="432" width="63" height="25" rx="12.5" class="pill" />
+        <circle cx="615" cy="444.5" r="3.5" fill="#5468FF" />
+        <text x="624" y="449" class="skill">vLLM</text>
+
+    <rect x="28" y="480" width="420" height="168" rx="12" class="categoryCard" />
+    <text x="46" y="500" class="category">MLOps &amp; Data Platforms</text>
+    <rect x="46" y="509" width="384" height="1" fill="#d0d7de" />
+
+        <rect x="46" y="520" width="77" height="25" rx="12.5" class="pill" />
+        <circle cx="58" cy="532.5" r="3.5" fill="#20BEFF" />
+        <text x="67" y="537" class="skill">Kaggle</text>
+
+        <rect x="131" y="520" width="191" height="25" rx="12.5" class="pill" />
+        <circle cx="143" cy="532.5" r="3.5" fill="#FFBE00" />
+        <text x="152" y="537" class="skill">Weights &amp; Biases (W&amp;B)</text>
+
+        <rect x="330" y="520" width="77" height="25" rx="12.5" class="pill" />
+        <circle cx="342" cy="532.5" r="3.5" fill="#0194E2" />
+        <text x="351" y="537" class="skill">MLflow</text>
+
+        <rect x="46" y="552" width="113" height="25" rx="12.5" class="pill" />
+        <circle cx="58" cy="564.5" r="3.5" fill="#FF6F00" />
+        <text x="67" y="569" class="skill">TensorBoard</text>
+
+        <rect x="167" y="552" width="56" height="25" rx="12.5" class="pill" />
+        <circle cx="179" cy="564.5" r="3.5" fill="#945DD6" />
+        <text x="188" y="569" class="skill">DVC</text>
+
+        <rect x="231" y="552" width="84" height="25" rx="12.5" class="pill" />
+        <circle cx="243" cy="564.5" r="3.5" fill="#F37626" />
+        <text x="252" y="569" class="skill">Jupyter</text>
+
+        <rect x="46" y="584" width="120" height="25" rx="12.5" class="pill" />
+        <circle cx="58" cy="596.5" r="3.5" fill="#F9AB00" />
+        <text x="67" y="601" class="skill">Google Colab</text>
+
+        <rect x="174" y="584" width="134" height="25" rx="12.5" class="pill" />
+        <circle cx="186" cy="596.5" r="3.5" fill="#017CEE" />
+        <text x="195" y="601" class="skill">Apache Airflow</text>
+
+        <rect x="46" y="616" width="120" height="25" rx="12.5" class="pill" />
+        <circle cx="58" cy="628.5" r="3.5" fill="#E25A1C" />
+        <text x="67" y="633" class="skill">Apache Spark</text>
+
+        <rect x="174" y="616" width="77" height="25" rx="12.5" class="pill" />
+        <circle cx="186" cy="628.5" r="3.5" fill="#66CCFF" />
+        <text x="195" y="633" class="skill">Hadoop</text>
+
+    <rect x="472" y="480" width="420" height="168" rx="12" class="categoryCard" />
+    <text x="490" y="500" class="category">Cloud, Systems &amp; Developer Tools</text>
+    <rect x="490" y="509" width="384" height="1" fill="#d0d7de" />
+
+        <rect x="490" y="520" width="84" height="25" rx="12.5" class="pill" />
+        <circle cx="502" cy="532.5" r="3.5" fill="#85EA2D" />
+        <text x="511" y="537" class="skill">Swagger</text>
+
+        <rect x="582" y="520" width="56" height="25" rx="12.5" class="pill" />
+        <circle cx="594" cy="532.5" r="3.5" fill="#232F3E" />
+        <text x="603" y="537" class="skill">AWS</text>
+
+        <rect x="646" y="520" width="77" height="25" rx="12.5" class="pill" />
+        <circle cx="658" cy="532.5" r="3.5" fill="#0db7ed" />
+        <text x="667" y="537" class="skill">Docker</text>
+
+        <rect x="731" y="520" width="77" height="25" rx="12.5" class="pill" />
+        <circle cx="743" cy="532.5" r="3.5" fill="#000000" />
+        <text x="752" y="537" class="skill">Vercel</text>
+
+        <rect x="490" y="552" width="105" height="25" rx="12.5" class="pill" />
+        <circle cx="502" cy="564.5" r="3.5" fill="#3448C5" />
+        <text x="511" y="569" class="skill">Cloudinary</text>
+
+        <rect x="603" y="552" width="70" height="25" rx="12.5" class="pill" />
+        <circle cx="615" cy="564.5" r="3.5" fill="#FCC624" />
+        <text x="624" y="569" class="skill">Linux</text>
+
+        <rect x="681" y="552" width="105" height="25" rx="12.5" class="pill" />
+        <circle cx="693" cy="564.5" r="3.5" fill="#557C94" />
+        <text x="702" y="569" class="skill">Kali Linux</text>
+
+        <rect x="490" y="584" width="84" height="25" rx="12.5" class="pill" />
+        <circle cx="502" cy="596.5" r="3.5" fill="#FF6C37" />
+        <text x="511" y="601" class="skill">Postman</text>
+
+        <rect x="582" y="584" width="56" height="25" rx="12.5" class="pill" />
+        <circle cx="594" cy="596.5" r="3.5" fill="#F05032" />
+        <text x="603" y="601" class="skill">Git</text>
+
+        <rect x="646" y="584" width="77" height="25" rx="12.5" class="pill" />
+        <circle cx="658" cy="596.5" r="3.5" fill="#181717" />
+        <text x="667" y="601" class="skill">GitHub</text>
+
+        <rect x="731" y="584" width="98" height="25" rx="12.5" class="pill" />
+        <circle cx="743" cy="596.5" r="3.5" fill="#0052CC" />
+        <text x="752" y="601" class="skill">Bitbucket</text>
+
+        <rect x="490" y="616" width="63" height="25" rx="12.5" class="pill" />
+        <circle cx="502" cy="628.5" r="3.5" fill="#0052CC" />
+        <text x="511" y="633" class="skill">Jira</text>
+
+    <rect x="28" y="664" width="864" height="104" rx="12" class="categoryCard" />
+    <text x="46" y="684" class="category">Databases &amp; Data Stores</text>
+    <rect x="46" y="693" width="828" height="1" fill="#d0d7de" />
+
+        <rect x="46" y="704" width="105" height="25" rx="12.5" class="pill" />
+        <circle cx="58" cy="716.5" r="3.5" fill="#4169E1" />
+        <text x="67" y="721" class="skill">PostgreSQL</text>
+
+        <rect x="159" y="704" width="84" height="25" rx="12.5" class="pill" />
+        <circle cx="171" cy="716.5" r="3.5" fill="#47A248" />
+        <text x="180" y="721" class="skill">MongoDB</text>
+
+        <rect x="251" y="704" width="70" height="25" rx="12.5" class="pill" />
+        <circle cx="263" cy="716.5" r="3.5" fill="#4479A1" />
+        <text x="272" y="721" class="skill">MySQL</text>
+
+        <rect x="329" y="704" width="77" height="25" rx="12.5" class="pill" />
+        <circle cx="341" cy="716.5" r="3.5" fill="#003B57" />
+        <text x="350" y="721" class="skill">SQLite</text>
+
+        <rect x="414" y="704" width="70" height="25" rx="12.5" class="pill" />
+        <circle cx="426" cy="716.5" r="3.5" fill="#DC382D" />
+        <text x="435" y="721" class="skill">Redis</text>
+
+        <rect x="492" y="704" width="84" height="25" rx="12.5" class="pill" />
+        <circle cx="504" cy="716.5" r="3.5" fill="#003545" />
+        <text x="513" y="721" class="skill">MariaDB</text>
+
+        <rect x="584" y="704" width="91" height="25" rx="12.5" class="pill" />
+        <circle cx="596" cy="716.5" r="3.5" fill="#FFCA28" />
+        <text x="605" y="721" class="skill">Firebase</text>
+
+        <rect x="683" y="704" width="91" height="25" rx="12.5" class="pill" />
+        <circle cx="695" cy="716.5" r="3.5" fill="#4053D6" />
+        <text x="704" y="721" class="skill">DynamoDB</text>
+
+        <rect x="782" y="704" width="91" height="25" rx="12.5" class="pill" />
+        <circle cx="794" cy="716.5" r="3.5" fill="#3FCF8E" />
+        <text x="803" y="721" class="skill">Supabase</text>
+
+        <rect x="46" y="736" width="127" height="25" rx="12.5" class="pill" />
+        <circle cx="58" cy="748.5" r="3.5" fill="#005571" />
+        <text x="67" y="753" class="skill">Elasticsearch</text>
+
+        <rect x="181" y="736" width="98" height="25" rx="12.5" class="pill" />
+        <circle cx="193" cy="748.5" r="3.5" fill="#29B5E8" />
+        <text x="202" y="753" class="skill">Snowflake</text>
+
+        <rect x="287" y="736" width="91" height="25" rx="12.5" class="pill" />
+        <circle cx="299" cy="748.5" r="3.5" fill="#4285F4" />
+        <text x="308" y="753" class="skill">BigQuery</text>
+
+        <rect x="386" y="736" width="98" height="25" rx="12.5" class="pill" />
+        <circle cx="398" cy="748.5" r="3.5" fill="#1287B1" />
+        <text x="407" y="753" class="skill">Cassandra</text>
+
+        <rect x="492" y="736" width="91" height="25" rx="12.5" class="pill" />
+        <circle cx="504" cy="748.5" r="3.5" fill="#FF6F61" />
+        <text x="513" y="753" class="skill">ChromaDB</text>
+
+        <rect x="591" y="736" width="91" height="25" rx="12.5" class="pill" />
+        <circle cx="603" cy="748.5" r="3.5" fill="#000000" />
+        <text x="612" y="753" class="skill">Pinecone</text>
+
+        <rect x="690" y="736" width="77" height="25" rx="12.5" class="pill" />
+        <circle cx="702" cy="748.5" r="3.5" fill="#DC244C" />
+        <text x="711" y="753" class="skill">Qdrant</text>
+
 </svg>

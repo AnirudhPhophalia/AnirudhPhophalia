@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">Anirudh Phophalia</title>
+  <desc id="description">Applied AI, cybersecurity research, and software engineering</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101a30"/>
+      <stop offset="1" stop-color="#172b42"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#68b8ff"/>
+      <stop offset="1" stop-color="#76e0c2"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#a9c5e0" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#background)"/>
+  <rect width="1200" height="300" rx="22" fill="url(#grid)"/>
+  <g fill="none" stroke="url(#accent)" stroke-opacity=".7" stroke-width="2">
+    <path d="M830 40h95l28 28h92"/>
+    <path d="M900 110h74l28-28h110"/>
+    <path d="M850 190h120l30-30h100"/>
+    <path d="M940 245h70l28-28h85"/>
+  </g>
+  <g fill="#76e0c2">
+    <circle cx="830" cy="40" r="4"/>
+    <circle cx="1045" cy="68" r="4"/>
+    <circle cx="900" cy="110" r="4"/>
+    <circle cx="1112" cy="82" r="4"/>
+    <circle cx="850" cy="190" r="4"/>
+    <circle cx="1100" cy="160" r="4"/>
+    <circle cx="940" cy="245" r="4"/>
+    <circle cx="1123" cy="217" r="4"/>
+  </g>
+  <rect x="64" y="58" width="5" height="184" rx="2.5" fill="url(#accent)"/>
+  <text x="96" y="129" fill="#f3f7fc" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="1">ANIRUDH PHOPHALIA</text>
+  <text x="98" y="174" fill="#b9c9dc" font-family="Segoe UI, Arial, sans-serif" font-size="21" letter-spacing="2">APPLIED AI  /  CYBERSECURITY RESEARCH  /  SOFTWARE</text>
+  <text x="98" y="218" fill="#76e0c2" font-family="Consolas, monospace" font-size="16">IDEAS INTO SYSTEMS / SYSTEMS INTO PRODUCTS</text>
+</svg>
