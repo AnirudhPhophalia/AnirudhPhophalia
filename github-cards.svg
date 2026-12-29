@@ -108,7 +108,7 @@
     </g>
   
           <text x="28" y="13" font-size="14" fill="#24292f" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif" letter-spacing="0.3">
-            1,115 contributions in the last 12 months
+            1,116 contributions in the last 12 months
           </text>
         </g>
         
@@ -148,8 +148,8 @@
           </linearGradient>
         </defs>
         
-        <path d="M 0 90 L 0 81.98813056379822 L 25.454545454545457 87.3293768545994 L 50.909090909090914 75.08902077151335 L 76.36363636363636 70.6379821958457 L 101.81818181818183 64.1839762611276 L 127.27272727272727 67.52225519287833 L 152.72727272727272 15 L 178.1818181818182 50.830860534124625 L 203.63636363636365 86.66172106824926 L 229.0909090909091 75.97922848664689 L 254.54545454545453 74.64391691394658 L 280 81.98813056379822 L 280 90 Z" fill="url(#headerAreaGradient)" />
-        <path d="M 0 81.98813056379822 L 25.454545454545457 87.3293768545994 L 50.909090909090914 75.08902077151335 L 76.36363636363636 70.6379821958457 L 101.81818181818183 64.1839762611276 L 127.27272727272727 67.52225519287833 L 152.72727272727272 15 L 178.1818181818182 50.830860534124625 L 203.63636363636365 86.66172106824926 L 229.0909090909091 75.97922848664689 L 254.54545454545453 74.64391691394658 L 280 81.98813056379822" fill="none" stroke="#0550ae" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 0 90 L 0 81.98813056379822 L 25.454545454545457 87.3293768545994 L 50.909090909090914 75.08902077151335 L 76.36363636363636 70.6379821958457 L 101.81818181818183 64.1839762611276 L 127.27272727272727 67.52225519287833 L 152.72727272727272 15 L 178.1818181818182 50.830860534124625 L 203.63636363636365 86.66172106824926 L 229.0909090909091 75.97922848664689 L 254.54545454545453 74.64391691394658 L 280 81.76557863501483 L 280 90 Z" fill="url(#headerAreaGradient)" />
+        <path d="M 0 81.98813056379822 L 25.454545454545457 87.3293768545994 L 50.909090909090914 75.08902077151335 L 76.36363636363636 70.6379821958457 L 101.81818181818183 64.1839762611276 L 127.27272727272727 67.52225519287833 L 152.72727272727272 15 L 178.1818181818182 50.830860534124625 L 203.63636363636365 86.66172106824926 L 229.0909090909091 75.97922848664689 L 254.54545454545453 74.64391691394658 L 280 81.76557863501483" fill="none" stroke="#0550ae" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
         
         <!-- X-axis labels -->
         <g transform="translate(0, 104)">
@@ -174,7 +174,7 @@
     <g transform="translate(0, 0) scale(1)">
       <path fill="#34d399" d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z" />
     </g>
-  <text x="26" y="12" font-size="13" fill="#57606a" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif" letter-spacing="0.3">Contributions (12mo)</text><text x="230" y="12" font-size="14" font-weight="600" fill="#24292f" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif" text-anchor="end" letter-spacing="0.2">1,115</text></g><g transform="translate(0, 54)">
+  <text x="26" y="12" font-size="13" fill="#57606a" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif" letter-spacing="0.3">Contributions (12mo)</text><text x="230" y="12" font-size="14" font-weight="600" fill="#24292f" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif" text-anchor="end" letter-spacing="0.2">1,116</text></g><g transform="translate(0, 54)">
     <g transform="translate(0, 0) scale(1)">
       <path fill="#a78bfa" d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z" />
     </g>
@@ -224,7 +224,7 @@
         </g>
         
         <text x="123" y="70" text-anchor="middle" font-size="26" font-weight="700" fill="#0550ae" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif" letter-spacing="0.3">
-          1,638
+          1,639
         </text>
         <text x="123" y="94" text-anchor="middle" font-size="12" font-weight="600" fill="#57606a" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif" letter-spacing="0.3">
           Total Contributions
@@ -243,7 +243,7 @@
           <circle cx="0" cy="0" r="32" fill="none" stroke="#d0d7de" stroke-width="5" opacity="0.4"/>
           <circle cx="0" cy="0" r="32" fill="none" stroke="#0550ae" stroke-width="5" 
                   stroke-dasharray="201.06192982974676" 
-                  stroke-dashoffset="201.06192982974676"
+                  stroke-dashoffset="194.35986550208852"
                   transform="rotate(-90)"
                   stroke-linecap="round"/>
           <!-- Fire icon positioned at top edge of circle - no background -->
@@ -255,7 +255,7 @@
   
           </g>
           <text x="0" y="8" text-anchor="middle" font-size="22" font-weight="700" fill="#24292f" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif" letter-spacing="0.3">
-            0
+            1
           </text>
         </g>
         
@@ -263,7 +263,7 @@
           Current Streak
         </text>
         <text x="123" y="126" text-anchor="middle" font-size="10" fill="#57606a" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif" opacity="0.7" letter-spacing="0.2">
-          No active streak
+          Dec 29 - Dec 29, 2026
         </text>
       </g>
       
@@ -294,7 +294,62 @@
   
 
     <svg x="22" y="52" width="64" height="64" viewBox="0 0 125 125">
-      <circle cx="62.5" cy="62.5" r="55" stroke="#d9e6f7" stroke-width="10" fill="none"/><circle cx="62.5" cy="62.5" r="55" stroke="#4c8fe8" stroke-width="10" stroke-linecap="round" fill="none" stroke-dasharray="223.5871491559856 345.57519189487726" transform="rotate(-90 62.5 62.5)"/><text x="62.5" y="52.5" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="700" fill="#434d58">Top</text><text x="62.5" y="72.5" text-anchor="middle" dominant-baseline="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="23" font-weight="700" fill="#434d58">35.3%</text>
+      
+
+  <!-- Transparent background -->
+
+  <!-- Full grey ring -->
+  <circle
+    cx="62.5"
+    cy="62.5"
+    r="55"
+    stroke="#d9e6f7"
+    stroke-width="10"
+    fill="none"
+  />
+
+  <!-- Blue percentage ring -->
+  <circle
+    cx="62.5"
+    cy="62.5"
+    r="55"
+    stroke="#4c8fe8"
+    stroke-width="10"
+    stroke-linecap="round"
+    fill="none"
+    stroke-dasharray="223.5871491559856 345.57519189487726"
+    transform="rotate(-90 62.5 62.5)"
+  />
+
+  <!-- Centered text -->
+  <text
+    x="62.5"
+    y="52.5"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    font-family="Segoe UI, Ubuntu, Sans-Serif"
+    font-size="20"
+    font-weight="700"
+    fill="#434d58"
+  >
+    Top
+  </text>
+
+  <!-- Centered percentage -->
+  <text
+    x="62.5"
+    y="72.5"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    font-family="Segoe UI, Ubuntu, Sans-Serif"
+    font-size="23"
+    font-weight="700"
+    fill="#434d58"
+  >
+    35.3%
+  </text>
+
+
     </svg>
   </svg>
   <rect x="1" y="1" width="918" height="661" rx="18" fill="none" stroke="url(#dashboardFrameGradient)" stroke-width="2" />
