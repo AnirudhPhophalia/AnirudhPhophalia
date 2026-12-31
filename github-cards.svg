@@ -243,7 +243,7 @@
           <circle cx="0" cy="0" r="32" fill="none" stroke="#d0d7de" stroke-width="5" opacity="0.4"/>
           <circle cx="0" cy="0" r="32" fill="none" stroke="#0550ae" stroke-width="5" 
                   stroke-dasharray="201.06192982974676" 
-                  stroke-dashoffset="194.35986550208852"
+                  stroke-dashoffset="201.06192982974676"
                   transform="rotate(-90)"
                   stroke-linecap="round"/>
           <!-- Fire icon positioned at top edge of circle - no background -->
@@ -255,7 +255,7 @@
   
           </g>
           <text x="0" y="8" text-anchor="middle" font-size="22" font-weight="700" fill="#24292f" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif" letter-spacing="0.3">
-            1
+            0
           </text>
         </g>
         
@@ -263,7 +263,7 @@
           Current Streak
         </text>
         <text x="123" y="126" text-anchor="middle" font-size="10" fill="#57606a" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, system-ui, sans-serif" opacity="0.7" letter-spacing="0.2">
-          Dec 29 - Dec 29, 2026
+          No active streak
         </text>
       </g>
       
